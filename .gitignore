@@ -1,6 +1,8 @@
 node_modules
 dist
 .env
+.env.*
+!.env.example
 .DS_Store
 
 # Logs
@@ -15,8 +17,9 @@ lerna-debug.log*
 dist-ssr
 *.local
 
-# Local tooling config (Claude Code preview, etc.)
-.claude/
+# Local tooling config (Claude Code preview, etc.) — settings.json (security rules) IS committed
+.claude/settings.local.json
+.claude/launch.json
 
 # Editor directories and files
 .vscode/*
