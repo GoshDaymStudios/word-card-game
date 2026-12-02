@@ -1,5 +1,10 @@
 # Cards & Words 🎴
 
+> **The game has moved → [wordlecrawler.no](https://wordlecrawler.no)**
+> This repository is no longer the live game. It is kept as an **infrastructure portfolio
+> project** — a snapshot of how the game was built, shipped and operated (Docker, CI/CD, VPS +
+> Nginx, monitoring). The old demo domain (birkelandboss.no) has expired.
+
 A web word game that mixes the simplicity of **Wordle** with the roguelike runs, stacking
 modifiers and escalating tension of **Balatro** — wrapped in a small but real
 ship-it-and-operate-it stack.
@@ -8,9 +13,9 @@ More than the game, the point is to demonstrate the infrastructure and operation
 shipping a real product — Docker, CI/CD, a VPS behind Nginx, secrets, health checks and
 monitoring.
 
-**Live demo:** [birkelandboss.no](https://birkelandboss.no)
-**Status:** Early access / beta. Playable end to end; gameplay balance, art and audio are
-still being polished.
+**Play the game:** [wordlecrawler.no](https://wordlecrawler.no)
+**Status of this repo:** Archived as an infrastructure showcase — active game development
+continues elsewhere.
 
 <p align="center">
   <img src="docs/screenshots/gameplay.gif" alt="Cards & Words gameplay" width="680">
@@ -83,7 +88,8 @@ The game itself is intentionally simple. The interesting part is everything behi
 
 React 19 + TypeScript (Vite) · Supabase (Postgres + row-level security) · Vitest · Docker +
 docker-compose · GitHub Actions (CI/CD) · Hetzner VPS + Nginx · UptimeRobot + Uptime Kuma ·
-deployed at [birkelandboss.no](https://birkelandboss.no).
+originally deployed at birkelandboss.no (expired; the game now lives at
+[wordlecrawler.no](https://wordlecrawler.no)).
 
 ## Run it locally
 
